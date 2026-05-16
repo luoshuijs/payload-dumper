@@ -1,0 +1,32 @@
+[package]
+name = "payload-dumper"
+version = "0.1.0"
+edition = "2024"
+authors = ["luoshuijs <luoshuijs@outlook.com>"]
+build = "build.rs"
+
+[dependencies]
+brotli = "8"
+bzip2 = "0.6"
+clap = { version = "4", features = ["derive"] }
+hex = "0.4"
+indicatif = "0.18"
+num_cpus = "1"
+prost = "0.14"
+qbsdiff = "1.4"
+rayon = "1"
+reqwest = { version = "0.13", default-features = false, features = ["blocking", "rustls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+xz2 = "0.1"
+zstd = "0.13"
+
+[build-dependencies]
+prost-build = "0.14"
+
+[dev-dependencies]
+tempfile = "3"
